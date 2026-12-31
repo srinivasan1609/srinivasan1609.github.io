@@ -146,3 +146,28 @@ section { padding-block: clamp(56px, 8vw, 110px); }
 footer { background: var(--hero); color: var(--hero-muted); font: 400 0.8rem var(--mono); border-top: 1px solid var(--hero-2); }
 footer .wrap { padding-block: 24px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* skills with icons: category label on the left, chips wrap on the right */
+.skills-band .wrap { display: grid; gap: 8px; }
+.skillset { margin: 0; display: grid; }
+.skillset > div { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 12px 32px; padding-block: 18px; border-top: 1px solid var(--rule); align-items: start; }
+.skillset dt { font: 500 0.8rem/2.6 var(--mono); text-transform: uppercase; letter-spacing: 0.05em; color: var(--green-text); }
+.skillset dd { margin: 0; }
+.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.chips li { display: inline-flex; align-items: center; gap: 10px; padding: 5px 14px 5px 5px; background: var(--surface); border: 1px solid var(--rule); font-weight: 600; font-size: 0.98rem; line-height: 1; transition: border-color .2s, transform .2s; }
+.chips li:hover { border-color: var(--green); transform: translateY(-2px); }
+.chips .ico { flex: none; display: grid; place-items: center; width: 34px; height: 34px; background: #1d1f22; color: var(--c); }
+.chips .ico svg { width: 20px; height: 20px; fill: currentColor; display: block; }
+.chips .ico svg[fill="none"] { fill: none; }
+.edu-band { padding-top: 0 !important; }
+.edu-band .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px 56px; }
+.edu-band h3 { font-size: 1.4rem; text-transform: uppercase; margin-bottom: 4px; }
+@media (max-width: 640px) {
+  .skillset > div { grid-template-columns: 1fr; gap: 10px; }
+  .skillset dt { line-height: 1.4; }
+  .chips { gap: 8px; }
+  .chips li { font-size: 0.92rem; padding-right: 12px; }
+  .chips .ico { width: 30px; height: 30px; }
+  .chips .ico svg { width: 18px; height: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .chips li { transition: none; } }
