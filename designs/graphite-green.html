@@ -85,16 +85,15 @@
         <p class="when">July 2023 to present · <span data-since="2023-07">3 years</span></p>
         <h3>Aero Data Ingest Platform</h3>
         <p class="org">Senior Software Engineer 1, Jeppesen ForeFlight (formerly a Boeing company), Bengaluru</p>
-        <p class="blurb">An event-driven platform that processes high-volume aeronautical data: 28-day AIRAC navigation cycles, live AIXM 5.1 and Digital NOTAM feeds, and IWXXM weather streams from air navigation service providers (ANSPs) worldwide.</p>
+        <p class="blurb">An enterprise event-driven data platform that processes high-velocity aeronautical data from Air Navigation Service Providers (ANSPs) around the world: 28-day AIRAC navigation cycles, live AIXM 5.1 and Digital NOTAM feeds, and IWXXM weather streams. It delivers this data in real time to downstream systems and flight EFBs for charting, flight planning, and pilot and crew decisions.</p>
         <ul class="points">
-          <li>Part of the core team building the ingestion framework that delivers this data in real time to downstream systems and flight EFBs, for charting, flight planning and other pilot and crew decisions.</li>
-          <li>Own the ELT module that transforms AIXM 5.1 into the legacy Postgres schema. Changes go through a cycle-aware review and ticketing process, then stream downstream through CDC to Kafka.</li>
-          <li>Built, as a side project, a RAG pipeline that generates DO-200B certification documents from enterprise knowledge sources. Document creation dropped from 3 weeks to 1 week, and 6 projects now use it, with 2 audits completed.</li>
-          <li>Merged fragmented ticketing and manual entry into one cycle-aware workflow that creates change tickets when an AIXM file arrives. User review time fell 35%.</li>
-          <li>Designed an append-only versioning model that meets FAA data-integrity rules and supports point-in-time queries across historical aeronautical data.</li>
-          <li>Built a CI pipeline with CodeQL and unit tests on every PR, automatic deploys to Dev and Test, and gated deploys to UAT and Production on AKS. Releases went from monthly to every two weeks.</li>
+          <li>Own and lead the ELT module that ingests navigational data and Digital NOTAM (DNOTAM) data received in the AIXM 5.1 schema into the legacy Postgres schema, where it is reviewed and the approved data is sent downstream through Kafka.</li>
+          <li>Started as a side project and built independently: a RAG pipeline on AWS Bedrock that generates DO-200B certification documents from enterprise knowledge sources. Document creation dropped from 3 weeks to 1 week, and 6 projects now use it, with 2 audits completed.</li>
+          <li>Wrote a Claude Skill that captures the team's development and testing best practices, standardising AI-assisted coding with Claude Code across the engineering team.</li>
+          <li>Merged fragmented ticketing and manual entry into one cycle-aware workflow that creates change tickets automatically when an AIXM file arrives, cutting user review time by 35%.</li>
+          <li>Built a CI pipeline with CodeQL and automated unit tests on every PR, continuous deployment to Dev and Test, and gated deployment to UAT and Production on AKS. Releases doubled from monthly to every two weeks.</li>
         </ul>
-        <p class="stack"><b>Tech:</b> Java 17, Spring Boot, Azure services, Postgres, GitHub, Docker, Kubernetes (AKS), Apache Kafka, AWS Bedrock, MCP</p>
+        <p class="stack"><b>Tech:</b> Java 21, Spring Boot, Azure services, Postgres, GitHub, Docker, Kubernetes (AKS), Apache Kafka, JUnit and TestNG, GenAI, RAG, AWS Bedrock, MCP</p>
       </article>
 
       <article class="stop" id="role-fiserv">
